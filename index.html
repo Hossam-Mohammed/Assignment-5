@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مدبّر | إدارة أموالك بذكاء</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-text">مدبّر</div>
+        <div class="logo-sub">إدارة أموالك بذكاء</div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">القائمة</div>
+        <a class="nav-item active" href="#">
+          <span class="nav-icon">🏠</span> الصفحة الرئيسية
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">💸</span> المعاملات
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">📊</span> الميزانيات
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">🏦</span> المدخرات
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">🧾</span> الفواتير الشهرية
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">📈</span> الاستثمارات
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">👥</span> مشاركة الفاتورة
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">🎯</span> الأهداف المالية
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">⚙️</span> الإعدادات
+        </a>
+      </nav>
+
+      <!-- Quick actions — each in its own ROW -->
+      <div class="quick-actions">
+        <div class="quick-title">إجراءات سريعة</div>
+        <div class="quick-list">
+          <button class="quick-btn">
+            <div
+              class="q-icon"
+              style="background: rgba(59, 130, 246, 0.1); color: var(--accent2)"
+            >
+              📤
+            </div>
+            إرسال أموال
+          </button>
+          <button class="quick-btn">
+            <div
+              class="q-icon"
+              style="background: rgba(34, 197, 94, 0.1); color: var(--accent)"
+            >
+              📥
+            </div>
+            إضافة دخل
+          </button>
+          <button class="quick-btn">
+            <div
+              class="q-icon"
+              style="background: rgba(249, 115, 22, 0.1); color: var(--accent5)"
+            >
+              🧾
+            </div>
+            دفع فاتورة
+          </button>
+          <button class="quick-btn">
+            <div
+              class="q-icon"
+              style="background: rgba(168, 85, 247, 0.1); color: var(--accent4)"
+            >
+              📈
+            </div>
+            استثمار جديد
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <div class="main">
+      <!-- TOPBAR with rounded bottom -->
+      <header class="topbar">
+        <div class="topbar-title">لوحة التحكم</div>
+        <div class="topbar-right">
+          <div class="status-pill">
+            <div class="status-dot"></div>
+            متصل
+          </div>
+          <div class="topbar-badge">
+            🔔
+            <div class="badge">2</div>
+          </div>
+          <img
+            class="avatar-sm"
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-2.jpg"
+            alt="المستخدم"
+          />
+        </div>
+      </header>
+
+      <!-- GRID -->
+      <div class="content">
+        <!-- BALANCE CARDS -->
+        <div class="balance-row">
+          <div class="balance-card main-bal">
+            <div class="bal-label">
+              <div
+                class="icon"
+                style="
+                  background: rgba(59, 130, 246, 0.1);
+                  color: var(--accent2);
+                "
+              >
+                💰
+              </div>
+              الرصيد الحالي
+            </div>
+            <div class="bal-amount">8,450 <span>جنية</span></div>
+            <div class="bal-change up">▲ 2.5%</div>
+          </div>
+          <div class="balance-card income">
+            <div class="bal-label">
+              <div
+                class="icon"
+                style="background: rgba(34, 197, 94, 0.1); color: var(--accent)"
+              >
+                📈
+              </div>
+              الدخل
+            </div>
+            <div class="bal-amount">15,000 <span>جنية</span></div>
+            <div class="bal-change up">▲ 8.2%</div>
+          </div>
+          <div class="balance-card expense">
+            <div class="bal-label">
+              <div
+                class="icon"
+                style="background: rgba(239, 68, 68, 0.1); color: var(--red)"
+              >
+                📉
+              </div>
+              المصروفات
+            </div>
+            <div class="bal-amount">10,000 <span>جنية</span></div>
+            <div class="bal-change down">▼ 1.2%</div>
+          </div>
+        </div>
+
+        <!-- TRANSACTIONS -->
+        <div class="card transactions-card">
+          <div class="card-header">
+            <div class="card-title">المعاملات الأخيرة</div>
+            <span class="card-link">عرض الكل</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>المعاملة</th>
+                <th>الفئة</th>
+                <th>التاريخ</th>
+                <th>الحالة</th>
+                <th style="text-align: left">المبلغ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <img
+                      class="tx-avatar"
+                      src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg"
+                      alt=""
+                    />
+                    <div>
+                      <div class="tx-name">محمود النجار</div>
+                      <div class="tx-sub">تحويل أموال</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-green">دخل</span></td>
+                <td>١٤ أكتوبر ٢٠٢٥</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-pos">+350 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <div
+                      class="tx-emoji-icon"
+                      style="background: rgba(249, 115, 22, 0.1)"
+                    >
+                      🍽️
+                    </div>
+                    <div>
+                      <div class="tx-name">مطعم Meat Moot</div>
+                      <div class="tx-sub">دفع مطعم</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-orange">طعام</span></td>
+                <td>14 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-neg">-2,200 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <div
+                      class="tx-emoji-icon"
+                      style="background: rgba(59, 130, 246, 0.1)"
+                    >
+                      🛒
+                    </div>
+                    <div>
+                      <div class="tx-name">مشتريات Amazon</div>
+                      <div class="tx-sub">تسوق إلكتروني</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-blue">تسوق</span></td>
+                <td>13 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-neg">-1,250 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <img
+                      class="tx-avatar"
+                      src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-2.jpg"
+                      alt=""
+                    />
+                    <div>
+                      <div class="tx-name">عمر المهدي</div>
+                      <div class="tx-sub">فاتورة مقسمة</div>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <span class="badge-cat badge-purple">فاتورة مقسمة</span>
+                </td>
+                <td>13 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-neg">-1,400 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <img
+                      class="tx-avatar"
+                      src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-3.jpg"
+                      alt=""
+                    />
+                    <div>
+                      <div class="tx-name">محمد عوض</div>
+                      <div class="tx-sub">دفع عمل حر</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-green">عمل</span></td>
+                <td>12 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-pos">+2,500 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <div
+                      class="tx-emoji-icon"
+                      style="background: rgba(234, 179, 8, 0.1)"
+                    >
+                      ⛽
+                    </div>
+                    <div>
+                      <div class="tx-name">محطة وقود Shell</div>
+                      <div class="tx-sub">شراء وقود</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-yellow">مواصلات</span></td>
+                <td>12 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--yellow)"
+                  ></span
+                  >معلق
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-neg">-700 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <div
+                      class="tx-emoji-icon"
+                      style="background: rgba(239, 68, 68, 0.1)"
+                    >
+                      🎬
+                    </div>
+                    <div>
+                      <div class="tx-name">اشتراك Netflix</div>
+                      <div class="tx-sub">اشتراك شهري</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-red">ترفيه</span></td>
+                <td>11 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-neg">-780 جنية</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="tx-info">
+                    <div
+                      class="tx-emoji-icon"
+                      style="background: rgba(34, 197, 94, 0.1)"
+                    >
+                      🏋️
+                    </div>
+                    <div>
+                      <div class="tx-name">نادي FitLife</div>
+                      <div class="tx-sub">عضوية شهرية</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="badge-cat badge-gray">صحة</span></td>
+                <td>10 أكتوبر 2025</td>
+                <td>
+                  <span
+                    class="status-dot-sm"
+                    style="background: var(--green)"
+                  ></span
+                  >مكتمل
+                </td>
+                <td style="text-align: left">
+                  <span class="amount-neg">-500 جنية</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ACTIVITY -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">الأنشطة الحديثة</div>
+          </div>
+          <div class="activity-item">
+            <div class="act-icon">🏦</div>
+            <div class="act-body">
+              <div class="act-title">إنشاء حساب توفير جديد</div>
+              <div class="act-desc">تم إنشاء حساب توفير بنك الأهلي بنجاح</div>
+              <div class="act-time">منذ ساعة واحدة</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-icon">💳</div>
+            <div class="act-body">
+              <div class="act-title">إضافة بطاقة جديدة</div>
+              <div class="act-desc">تمت إضافة بطاقة Visa الجديدة ****2847</div>
+              <div class="act-time">منذ 3 ساعات</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-icon">📊</div>
+            <div class="act-body">
+              <div class="act-title">تحديث الميزانية الشهرية</div>
+              <div class="act-desc">
+                تم تعديل ميزانية الترفيه إلى 1,500 جنية
+              </div>
+              <div class="act-time">منذ 6 ساعات</div>
+            </div>
+          </div>
+          <button class="view-all-btn">عرض جميع الأنشطة (23)</button>
+        </div>
+
+        <!-- BILLS -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">الفواتير الشهرية</div>
+            <span class="card-link">عرض الكل</span>
+          </div>
+          <div class="bills-total">
+            <div class="bills-total-num">1,920</div>
+            <div class="bills-total-label">جنية — إجمالي الفواتير</div>
+          </div>
+          <div class="bill-item">
+            <div class="bill-left">
+              <div
+                class="bill-icon"
+                style="background: rgba(59, 130, 246, 0.1)"
+              >
+                🌐
+              </div>
+              <div>
+                <div class="bill-name">إنترنت</div>
+                <div class="bill-due urgent">يستحق في 3 أيام</div>
+              </div>
+            </div>
+            <div class="bill-amount">450 جنية</div>
+          </div>
+          <div class="bill-item">
+            <div class="bill-left">
+              <div class="bill-icon" style="background: rgba(234, 179, 8, 0.1)">
+                ⚡
+              </div>
+              <div>
+                <div class="bill-name">كهرباء</div>
+                <div class="bill-due soon">يستحق في 5 أيام</div>
+              </div>
+            </div>
+            <div class="bill-amount">400 جنية</div>
+          </div>
+          <div class="bill-item">
+            <div class="bill-left">
+              <div
+                class="bill-icon"
+                style="background: rgba(168, 85, 247, 0.1)"
+              >
+                📱
+              </div>
+              <div>
+                <div class="bill-name">هاتف</div>
+                <div class="bill-due">يستحق في 10 أيام</div>
+              </div>
+            </div>
+            <div class="bill-amount">290 جنية</div>
+          </div>
+          <div class="bill-item">
+            <div class="bill-left">
+              <div class="bill-icon" style="background: rgba(239, 68, 68, 0.1)">
+                🎬
+              </div>
+              <div>
+                <div class="bill-name">Netflix</div>
+                <div class="bill-due">يستحق في 15 يوم</div>
+              </div>
+            </div>
+            <div class="bill-amount">780 جنية</div>
+          </div>
+        </div>
+
+        <!-- BUDGET -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">نظرة عامة على الميزانية</div>
+            <span class="card-link">التفاصيل</span>
+          </div>
+          <div class="budget-summary">
+            <div>
+              <div class="budget-stat-label">إجمالي الميزانية</div>
+              <div class="budget-stat-val">10,000 جنية</div>
+            </div>
+            <div>
+              <div class="budget-stat-label">المتبقي</div>
+              <div class="budget-stat-val" style="color: var(--accent)">
+                1,750 جنية
+              </div>
+            </div>
+          </div>
+          <div class="budget-item">
+            <div class="budget-label-row">
+              <span class="budget-cat">ترفيه</span>
+              <span class="budget-meta">750 / 1,500 — 50%</span>
+            </div>
+            <div class="progress-bar">
+              <div
+                class="progress-fill"
+                style="width: 50%; background: var(--accent2)"
+              ></div>
+            </div>
+          </div>
+          <div class="budget-item">
+            <div class="budget-label-row">
+              <span class="budget-cat">فواتير</span>
+              <span class="budget-meta" style="color: var(--red)"
+                >2,000 / 2,000 — 100%</span
+              >
+            </div>
+            <div class="progress-bar">
+              <div
+                class="progress-fill"
+                style="width: 100%; background: var(--red)"
+              ></div>
+            </div>
+          </div>
+          <div class="budget-item">
+            <div class="budget-label-row">
+              <span class="budget-cat">العناية الشخصية</span>
+              <span class="budget-meta">1,200 / 1,500 — 80%</span>
+            </div>
+            <div class="progress-bar">
+              <div
+                class="progress-fill"
+                style="width: 80%; background: var(--accent5)"
+              ></div>
+            </div>
+          </div>
+          <div class="budget-item">
+            <div class="budget-label-row">
+              <span class="budget-cat">مستلزمات المنزل</span>
+              <span class="budget-meta">4,300 / 5,000 — 86%</span>
+            </div>
+            <div class="progress-bar">
+              <div
+                class="progress-fill"
+                style="width: 86%; background: var(--yellow)"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CHART -->
+        <div class="card chart-area">
+          <div class="card-header">
+            <div class="card-title">الدخل مقابل المصروفات</div>
+            <span class="card-link">التحليل</span>
+          </div>
+          <div class="chart-legend">
+            <div class="legend-item">
+              <div class="legend-dot" style="background: var(--accent)"></div>
+              الدخل
+            </div>
+            <div class="legend-item">
+              <div class="legend-dot" style="background: var(--accent2)"></div>
+              المصروفات
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <div class="chart-group">
+              <div class="bar bar-income" style="height: 90px"></div>
+              <div class="bar bar-expense" style="height: 70px"></div>
+            </div>
+            <div class="chart-group">
+              <div class="bar bar-income" style="height: 115px"></div>
+              <div class="bar bar-expense" style="height: 95px"></div>
+            </div>
+            <div class="chart-group">
+              <div class="bar bar-income" style="height: 80px"></div>
+              <div class="bar bar-expense" style="height: 110px"></div>
+            </div>
+            <div class="chart-group">
+              <div class="bar bar-income" style="height: 140px"></div>
+              <div class="bar bar-expense" style="height: 100px"></div>
+            </div>
+          </div>
+          <div class="chart-labels">
+            <div class="chart-label">الأسبوع 1</div>
+            <div class="chart-label">الأسبوع 2</div>
+            <div class="chart-label">الأسبوع 3</div>
+            <div class="chart-label">الأسبوع 4</div>
+          </div>
+        </div>
+
+        <!-- PAYMENT METHODS — all 3 cards with flip -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">وسائل الدفع</div>
+            <span class="card-link">إدارة</span>
+          </div>
+          <div class="cards-scroll">
+            <!-- VISA — flip card -->
+            <div class="card-flip">
+              <div class="card-flip-inner">
+                <!-- front -->
+                <div class="card-face visa-face">
+                  <div class="card-face-row">
+                    <div class="card-primary-tag">بطاقة أساسية</div>
+                    <div class="card-network" style="color: #22c55e">VISA</div>
+                  </div>
+                  <div class="card-number">•••• •••• •••• 4532</div>
+                  <div class="card-face-footer">
+                    <div>
+                      <div class="card-meta-label">حامل البطاقة</div>
+                      <div class="card-meta-val">سيف أسامة</div>
+                    </div>
+                    <div>
+                      <div class="card-meta-label">تنتهي</div>
+                      <div class="card-meta-val">12/26</div>
+                    </div>
+                  </div>
+                </div>
+                <!-- back -->
+                <div class="card-back visa-back">
+                  <div class="card-back-strip"></div>
+                  <div class="card-back-cvv">
+                    <span class="cvv-label">CVV</span>
+                    <span class="cvv-value">123</span>
+                  </div>
+                  <div class="card-back-info">
+                    بنك مصر — Visa Classic<br />استخدم بطاقتك بأمان في جميع
+                    أنحاء العالم
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- MASTERCARD — flip card -->
+            <div class="card-flip">
+              <div class="card-flip-inner">
+                <div class="card-face mc-face">
+                  <div class="card-face-row">
+                    <div class="card-primary-tag">بطاقة ثانوية</div>
+                    <div class="card-network" style="color: #f97316">
+                      Mastercard
+                    </div>
+                  </div>
+                  <div class="card-number">•••• •••• •••• 8901</div>
+                  <div class="card-face-footer">
+                    <div>
+                      <div class="card-meta-label">حامل البطاقة</div>
+                      <div class="card-meta-val">سيف أسامة</div>
+                    </div>
+                    <div>
+                      <div class="card-meta-label">تنتهي</div>
+                      <div class="card-meta-val">08/27</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-back mc-back">
+                  <div class="card-back-strip"></div>
+                  <div class="card-back-cvv">
+                    <span class="cvv-label">CVV</span>
+                    <span class="cvv-value">456</span>
+                  </div>
+                  <div class="card-back-info">
+                    CIB — Mastercard Gold<br />مدفوعات عالمية مع مكافآت
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PAYPAL — flip card (card style) -->
+            <div class="card-flip">
+              <div class="card-flip-inner">
+                <div class="card-face pp-face">
+                  <div class="card-face-row">
+                    <div class="card-primary-tag">محفظة رقمية</div>
+                    <div
+                      class="card-network"
+                      style="color: #fff; font-size: 1.1rem; letter-spacing: 0"
+                    >
+                      <span style="color: #009cde">Pay</span
+                      ><span style="color: #012169">Pal</span>
+                    </div>
+                  </div>
+                  <div class="card-number">seif@example.com</div>
+                  <div class="card-face-footer">
+                    <div>
+                      <div class="card-meta-label">حامل الحساب</div>
+                      <div class="card-meta-val">سيف أسامة</div>
+                    </div>
+                    <div>
+                      <div class="card-meta-label">الحالة</div>
+                      <div class="card-meta-val" style="color: #4ade80">
+                        ✓ موثق
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-back pp-back">
+                  <div class="card-back-strip"></div>
+                  <div class="card-back-cvv">
+                    <span class="cvv-label">رصيد</span>
+                    <span class="cvv-value">$240</span>
+                  </div>
+                  <div class="card-back-info">
+                    PayPal الشخصي — محمي بالكامل<br />مدفوعات آمنة في أي مكان
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACCOUNT SUMMARY -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">ملخص الحساب</div>
+            <span class="card-link">التفاصيل</span>
+          </div>
+          <div class="account-item">
+            <div class="acc-left">
+              <div class="acc-icon" style="background: rgba(59, 130, 246, 0.1)">
+                🏛️
+              </div>
+              <div>
+                <div class="acc-name">حساب جاري</div>
+                <div class="acc-bank">بنك مصر [•••• 4532]</div>
+              </div>
+            </div>
+            <div class="acc-amount pos">8,450 جنية</div>
+          </div>
+          <div class="account-item">
+            <div class="acc-left">
+              <div class="acc-icon" style="background: rgba(34, 197, 94, 0.1)">
+                💰
+              </div>
+              <div>
+                <div class="acc-name">حساب التوفير</div>
+                <div class="acc-bank">بنك مصر [•••• 8901]</div>
+              </div>
+            </div>
+            <div class="acc-amount pos">297,540 جنية</div>
+          </div>
+          <div class="account-item">
+            <div class="acc-left">
+              <div class="acc-icon" style="background: rgba(239, 68, 68, 0.1)">
+                💳
+              </div>
+              <div>
+                <div class="acc-name">بطاقة ائتمان</div>
+                <div class="acc-bank">متاح: 1,850 من 2,500 جنية</div>
+              </div>
+            </div>
+            <div class="acc-amount neg">-6,000 جنية</div>
+          </div>
+        </div>
+      </div>
+      <!-- /content -->
+    </div>
+    <!-- /main -->
+  </body>
+</html>
